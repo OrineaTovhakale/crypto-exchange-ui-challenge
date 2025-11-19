@@ -11,7 +11,7 @@
 - Professional Git workflow with multiple branches
 
 ### APK Download (Android)
-[Download APK – Click here to install](https://drive.google.com/file/d/REPLACE_WITH_REAL_LINK/view?usp=sharing)
+[Download APK – Click here to install]https://drive.google.com/file/d/1dxvUAm3lWe8NFGs467u86UXouGLaqWWy/view?usp=sharing
 
 ### Screenshots
 <img src="screenshots/1.png" width="300" alt="Screenshot 1" />
@@ -25,3 +25,4 @@
 
 **All requirements met • Ready for submission**
 
+Added APK download link.
