@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Crypto Exchange",
+    "slug": "crypto-exchange-ui",
+    "scheme": "cryptoexchange",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.cryptoexchangeui"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.anonymous.cryptoexchangeui"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8c7cbfe6-bbb5-40d4-8dcb-e5d24029bea4"
+      }
+    }
+  }
+}
